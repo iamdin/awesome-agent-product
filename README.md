@@ -24,6 +24,7 @@ Native and cross-platform desktop applications for running, orchestrating, and r
 - [Agentastic](https://agentastic.dev) - Terminal-first multi-agent IDE for Mac.
 - [Aizen](https://aizen.win/) - Bring order to your repos. Switch worktrees, not windows.
 - [Alma](https://alma.now) - Elegant AI provider orchestration desktop app.
+- [Alook](https://github.com/alookai/alook) - Multi-Agent Collaboration for Team and Friends.
 - [Ami](https://ami.dev) - Run coding agents on your desktop without breaking your flow.
 - [Aperant](https://github.com/AndyMik90/Aperant) - Autonomous multi-session AI coding.
 - [BitFun](https://github.com/GCWing/BitFun) - Agentic Development Environment for human-machine collaboration in software development.
