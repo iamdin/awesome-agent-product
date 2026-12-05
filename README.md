@@ -44,6 +44,7 @@ Native and cross-platform desktop applications for running, orchestrating, and r
 - [Jean](https://github.com/coollabsio/jean) - A dev environment for AI agents.
 - [Lody](https://lody.ai/) - Run coding agents in parallel on desktop and mobile and share context with your team.
 - [Maestro](https://github.com/RunMaestro/Maestro) - Cross-platform app for orchestrating multiple AI coding agents in parallel.
+- [Mel](https://openmel.dev) - Desktop agentic terminal that runs Claude Code, Codex and its own coding agents side by side, with a VS Code extension.
 - [Multica](https://github.com/multica-ai/multica) - The open-source managed agents platform that turns coding agents into real teammates.
 - [Mux](https://github.com/coder/mux) - A desktop app for isolated, parallel agentic development.
 - [Nimbalyst](https://github.com/nimbalyst/nimbalyst) - Open-source visual workspace running parallel Claude Code, Codex, and OpenCode sessions with markdown, mockups, and task tracking.
